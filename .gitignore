@@ -1,0 +1,39 @@
+
+# Unity generado
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Archivos de compilación
+[Bb]uild/
+[Bb]uilds/
+[Dd]ist/
+
+# Visual Studio
+.vs/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+
+# Rider
+.idea/
+*.sln.iml
+
+# Archivos temporales
+*.tmp
+*.bak
+*.cache
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
